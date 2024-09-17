@@ -1,1 +1,1 @@
-This wiki will have various things
+This is a wiki for games or tech demos I make using Ursina
