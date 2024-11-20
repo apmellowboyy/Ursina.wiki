@@ -1,6 +1,6 @@
 This is a 2 player Mortal Kombat style fighting game.
 
-NOTE: use pip install pygame in order to use sound files!
+NOTE: Input pip install pygame in any command terminal in order to use sound files!
 
 # player 1 controls:
 * A - left
