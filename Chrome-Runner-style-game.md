@@ -41,5 +41,29 @@ We use import time for time.sleep() to add a delay before application.quit() clo
 
 I added simple dev credits if the player happens to jump over the teleports at the end of each stage. Did you know the first gaming easter egg was a dev credit from Warren Robbinett inside of Atari's Adventure? 
 
+The stage2 function takes all the enemy entities and scales them twice their size for a challenging stage 2. The first teleport is swapped out as well as the games objectives. Players position goes back to the beginning of the line and the game proceeds.
 * application - https://www.ursinaengine.org/api_reference.html#application
 
+
+![image](https://github.com/user-attachments/assets/f3876a76-1cfe-4bd8-b153-c98d424f1e11)
+
+This is the update function, it updates the code every frame and is used for score keeping and such. Global brings in the jumpTimer and jumping variables. Player x += 0.15 within the update makes the player move right constantly as a rate of 15. THis is how were gonna get our gameplay loop. Inputs use held_keys[], so pairing W with the false jumping variable we get a jump, the jumptimer shoots to 0.75. 
+If the player is jumping they are suspended at y = 2 while the timer counts down with time.dt. When the jumptimer reaches 0 the player is put back to y = 0.
+
+* https://www.ursinaengine.org/api_reference.html#Keys
+
+The camera is back and with it in the update function, it will constantly stay looking at the player as well as move alongside them.  
+
+![image](https://github.com/user-attachments/assets/fc9b33e3-3eea-4ba7-858c-b97840dff286)
+
+These are the collisions between the player and enemy entities. if the player intersects an enemy the gameOver text displays, invoke calls exitGame and it closes after the delay in the function. 
+
+* https://www.ursinaengine.org/api_reference.html#Collider
+* https://www.ursinaengine.org/api_reference.html#ursinastuff
+
+
+![image](https://github.com/user-attachments/assets/6c1f44eb-bfc2-49df-891d-81c2f7920114)
+
+If the player intersects with the teleport entity the stage2 function is called. If the player intersects with the second teleporter the gameWin text is displayed, the completeGame function is invoked and the game closes just like in the endGame function. If the player jumps over the teleports and intersects with the invisible easterEggBlock then devCredits is called. 
+
+runner.run() runs the game of course, enjoy!
