@@ -34,8 +34,9 @@ We can also add and remove text with the same logic as the entities. We can scal
 
 ![image](https://github.com/user-attachments/assets/e23cdd42-dec9-41e4-a0f4-a904f979f5da)
 
-Time is pre built into ursina and we use that to close the application upon winning and losing. Depending on gameplay results these functions are called, delaying application.quit() using time.sleep()
+We use import time for time.sleep() to add a delay before application.quit() closes the game.
 
+* application - https://www.ursinaengine.org/api_reference.html#application 
 ![image](https://github.com/user-attachments/assets/4ac26f2d-69ef-4029-9da4-d2e18b8c18f6)
 
 I added simple dev credits if the player happens to jump over the teleports at the end of each stage. Did you know the first gaming easter egg was a dev credit from Warren Robbinett inside of Atari's Adventure? 
